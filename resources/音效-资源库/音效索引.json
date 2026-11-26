@@ -1,7 +1,7 @@
 {
  "version": "2.0",
  "updated": "2026-11-03",
- "root": "/Users/jacky/Library/CloudStorage/坚果云-jackyshen@uperform.cn/优普丰大文件(默认不同步到本地)/02 通用市场开拓/05 市场运营活动/28 短视频策划/短视频脚本策划稿/随意口播系列/引擎-模板/resources/音效-资源库",
+ "root": "/Users/jacky/.agents/skills/jackyshen-talking-kinetic-video/resources/音效-资源库",
  "policy": {
   "source": "剪映官方音效（用户挑选，唯一内置来源）",
   "rule": "任何视频项目的音效一律从本库取用；禁止用正弦/包络等程序合成音效替代真实录音",
